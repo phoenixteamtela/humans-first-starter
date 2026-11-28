@@ -1,0 +1,12 @@
+/* Humans First: the reference lender's colors and type, as CSS variables. */
+:root {
+  --hf1-navy: #03334d;
+  --hf1-teal: #006b78;
+  --hf1-green: #00a66b;
+  --hf1-lime: #b7f94e;
+  --hf1-coral: #ff7a59;
+  --hf1-mist: #eaf5f1;
+  --hf1-ink: #12303d;
+  --hf1-gradient: linear-gradient(45deg, #006b78, #00a66b 50%, #b7f94e);
+  --hf1-font: ui-rounded, "SF Pro Rounded", "Nunito", "Avenir Next", system-ui, sans-serif;
+}

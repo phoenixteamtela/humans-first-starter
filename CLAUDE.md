@@ -17,6 +17,7 @@ This repository is one person's build of a mortgage lender for the Human Futures
 
 - A nonbank lender that makes one kind of loan: a non-QM bank statement loan for a self-employed borrower buying a home to live in.
 - Its rules are in `knowledge/humans-first-guidelines.md`, unless the person has written guidelines of their own. Theirs win.
+- `humans-first/` holds the brand of Humans First, the reference lender. The person's lender has its own name and brand, in their own `brand.md`. Use Humans First's logo and colors only if the person is building Humans First itself.
 - The borrower is Stella Bright. Her facts are in `borrower/stella-bright.json`. Load them from the file. Do not make up other facts about her.
 
 ## How to work

@@ -26,6 +26,7 @@ Everything here is for teaching. Humans First is not a real lender, Stella Brigh
 | `knowledge/glossary.md` | The words, in plain English. |
 | `knowledge/federal-rules.md` | The federal rules a home loan answers to, in plain words. |
 | `knowledge/humans-first-guidelines.md` | The reference lender's guidelines for its one loan. |
+| `humans-first/` | The reference lender's brand, as an example: its logo, colors, promise, and voice. |
 | `borrower/stella-bright.md` | Stella's story. |
 | `borrower/stella-bright.json` | Stella's facts, for your lender to load. |
 | `sessions/` | What to do in each session, and what to bring back. |

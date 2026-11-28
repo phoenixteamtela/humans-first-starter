@@ -8,7 +8,7 @@ Do `SETUP.md`: Opus as your model, and the status line.
 
 ## Round one: who your lender is
 
-1. Decide your lender's name, who it serves, and what it promises. Write it in a file called `brand.md`, in your own words.
+1. Decide your lender's name, who it serves, and what it promises. Write it in a file called `brand.md`, in your own words. `humans-first/brand.md` shows what a finished one looks like.
 2. Ask Claude to build your lender's front door: the first page a borrower sees.
 3. Open it. It works when a borrower can arrive and see why to choose you.
 
