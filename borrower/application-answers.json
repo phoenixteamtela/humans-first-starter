@@ -1,0 +1,83 @@
+{
+  "note": "What Stella Bright would put on her loan application. Stella is made up. There is no Social Security number here, and your lender should not ask for or invent one.",
+  "borrower": {
+    "name": "Stella Bright",
+    "dateOfBirth": "1992-03-14",
+    "maritalStatus": "Unmarried",
+    "dependents": 0,
+    "citizenship": "U.S. citizen",
+    "phone": "614-555-0142",
+    "email": "stella@brightsidesalon.example"
+  },
+  "currentAddress": {
+    "street": "88 Linden Court, Apt 3B",
+    "city": "Columbus",
+    "state": "OH",
+    "zip": "43215",
+    "housing": "Rents",
+    "monthlyRent": 1650,
+    "yearsThere": 4
+  },
+  "employment": {
+    "kind": "Self-employed",
+    "business": "Bright Side Salon",
+    "role": "Owner",
+    "ownership": "100 percent",
+    "started": "2020-09-01",
+    "businessAddress": "212 Larkin Street, Columbus, OH 43215",
+    "businessPhone": "614-555-0177"
+  },
+  "income": {
+    "how": "Worked out from 12 months of business bank statements. See documents/bank-statements."
+  },
+  "assets": [
+    {
+      "what": "Personal checking ...3320",
+      "balance": 14000
+    },
+    {
+      "what": "Personal savings ...1187",
+      "balance": 80000
+    },
+    {
+      "what": "Retirement account",
+      "balance": 38000
+    }
+  ],
+  "debts": [
+    {
+      "what": "Car loan",
+      "balance": 14800,
+      "payment": 410
+    },
+    {
+      "what": "Student loan",
+      "balance": 11200,
+      "payment": 180
+    },
+    {
+      "what": "Credit card",
+      "balance": 2300,
+      "payment": 95
+    }
+  ],
+  "loanAndProperty": {
+    "purpose": "Purchase",
+    "address": "1420 Larkspur Lane, Columbus, OH 43221",
+    "kind": "Single-family house",
+    "occupancy": "Primary residence",
+    "price": 420000,
+    "downPayment": 63000,
+    "loanAmount": 357000,
+    "downPaymentFrom": "Personal savings"
+  },
+  "declarations": {
+    "willLiveInTheHome": true,
+    "ownedAHomeInLastThreeYears": false,
+    "borrowingAnyOfTheDownPayment": false,
+    "bankruptcyInLastSevenYears": false,
+    "foreclosureInLastSevenYears": false,
+    "partyToALawsuit": false,
+    "coSignerOnAnotherDebt": false
+  }
+}

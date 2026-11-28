@@ -17,7 +17,7 @@ Humans First is the reference lender for this program. It is made up. This is it
 
 ## The logo
 
-A house that is also a face, with a spark for an antenna: a home, a person, and the AI that helps.
+A heart with a spark set into it: the person first, and the AI that helps.
 
 | File | Use it |
 |---|---|

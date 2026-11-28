@@ -17,4 +17,4 @@ Anything you did by hand that Claude could have done. If something is on this li
 
 ## Work
 
-- [ ] Session 1: name the lender, build its front door, answer Stella's first ask
+- [ ] Session 1: name the lender, build its front door, start Stella's application

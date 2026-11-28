@@ -8,6 +8,8 @@ Her tax returns show little income, because her accountant writes off everything
 
 Her facts are in `stella-bright.json`: the house, the loan she wants, her debts, her savings, and twelve months of the salon's deposits. Your lender loads them from that file.
 
+What she would put on her application is in `application-answers.json`, and what she hands over with it is in `documents/`: twelve months of the salon's bank statements, a letter from her accountant, and her business license.
+
 What happens to Stella over the six sessions:
 
 1. She finds your lender.

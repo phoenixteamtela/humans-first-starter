@@ -29,6 +29,8 @@ Everything here is for teaching. Humans First is not a real lender, Stella Brigh
 | `humans-first/` | The reference lender's brand, as an example: its logo, colors, promise, and voice. |
 | `borrower/stella-bright.md` | Stella's story. |
 | `borrower/stella-bright.json` | Stella's facts, for your lender to load. |
+| `borrower/application-answers.json` | What Stella would put on her application. |
+| `borrower/documents/` | What she hands over: 12 months of bank statements, her accountant's letter, her business license. |
 | `sessions/` | What to do in each session, and what to bring back. |
 | `tasks/lessons.md` | Every correction you make, written down so it stays fixed. |
 | `tasks/todo.md` | Your plan. Its NEXT block is where every session starts. |

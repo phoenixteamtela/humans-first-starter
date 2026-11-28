@@ -12,11 +12,13 @@ Do `SETUP.md`: Opus as your model, and the status line.
 2. Ask Claude to build your lender's front door: the first page a borrower sees.
 3. Open it. It works when a borrower can arrive and see why to choose you.
 
-## Round two: the first lead
+## Round two: Stella starts her application
 
-1. Stella Bright asks your lender for a pre-approval. Decide what your lender needs to know from her to answer.
-2. Ask Claude to build it. Find one thing a loan officer would get wrong or leave out, and correct it.
+1. Stella applies at your lender. Decide what it asks her first: who she is, her income, the home, the loan.
+2. Ask Claude to build it, using `borrower/application-answers.json`. Find one thing a loan officer would get wrong or leave out, and correct it.
 3. Write the correction in `tasks/lessons.md`.
+
+A real application asks for a Social Security number. Yours leaves it out: made-up data only.
 
 ## Before you stop
 
@@ -24,9 +26,9 @@ Tell Claude "close the session". It writes your lessons, rewrites the NEXT block
 
 ## Bring back to session 2
 
-- Your lender, further on: a name, a front door, and a way to take a borrower's first ask.
+- Your lender, further on: a name, a front door, and the start of Stella's application.
 - Your `tasks/lessons.md`, with every correction you made.
 - Your `docs/methodology.md`, with an entry for every time you sat down to build.
 - One thing about how a mortgage works that you could not answer while you built.
 
-Session 2 is the application.
+Session 2 finishes the application and gives Stella her Loan Estimate.
