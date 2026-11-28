@@ -1,6 +1,6 @@
 # Humans First: the brand
 
-Humans First is the reference lender for this program. It is made up. This is its brand, here as an example of what a finished one looks like. Your lender gets its own: its name, who it serves, and what it promises go in a `brand.md` of your own at the top of your repository.
+Humans First is the reference lender for this program. It is made up. This is its brand. In session 1 everyone builds Humans First with it. After that your own lender gets its own: its name, who it serves, and what it promises go in a `brand.md` at the top of your repository, and this one is your example of what a finished brand looks like.
 
 ## Who it is
 

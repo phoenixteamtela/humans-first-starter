@@ -2,7 +2,9 @@
 
 The starting point for the Human Futures build: over six sessions you build a working mortgage lender and take one borrower, Stella Bright, through the whole life of her loan.
 
-Humans First is Tela's lender and the reference. It is a nonbank lender that makes one kind of loan: a non-QM bank statement loan for self-employed borrowers. You build your own lender, with your own name and brand, that makes the same kind of loan.
+Humans First is Tela's lender and the reference. It is a nonbank lender that makes one kind of loan: a non-QM bank statement loan for self-employed borrowers.
+
+In session 1 everyone builds on Humans First, with the brand in this repository. Before session 2 you stand up your own lender, with your own name and brand, that makes the same kind of loan.
 
 Everything here is for teaching. Humans First is not a real lender, Stella Bright is not a real person, and the guidelines are not a real lender's guidelines.
 

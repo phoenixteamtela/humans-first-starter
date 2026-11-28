@@ -17,4 +17,5 @@ Anything you did by hand that Claude could have done. If something is on this li
 
 ## Work
 
-- [ ] Session 1: name the lender, build its front door, start Stella's application
+- [ ] Session 1, in class: Humans First's front door, and the start of Stella's application
+- [ ] Before session 2: my own lender, with its name and brand, its front door, and the start of Stella's application
