@@ -29,7 +29,9 @@ Everything here is for teaching. Humans First is not a real lender, Stella Brigh
 | `borrower/stella-bright.md` | Stella's story. |
 | `borrower/stella-bright.json` | Stella's facts, for your lender to load. |
 | `sessions/` | What to do in each session, and what to bring back. |
-| `lessons.md` | Every correction you make, written down so it stays fixed. |
+| `tasks/lessons.md` | Every correction you make, written down so it stays fixed. |
+| `tasks/todo.md` | Your plan. Its NEXT block is where every session starts. |
+| `docs/methodology.md` | Your method log: one entry a session, on how you built it. |
 
 The knowledge base is plain files on purpose. Claude reads them directly. You do not need to find, download, or index any guide.
 
@@ -37,4 +39,5 @@ The knowledge base is plain files on purpose. Claude reads them directly. You do
 
 - Made-up data only. No real person's information goes into anything you build.
 - You build the lender. Claude builds the software. You decide what is right.
-- When Claude gets something wrong, correct it, then write the correction in `lessons.md` or `CLAUDE.md` so it does not happen again.
+- When Claude gets something wrong, correct it, then write the correction in `tasks/lessons.md` or `CLAUDE.md` so it does not happen again.
+- Close every session: lessons written, the NEXT block rewritten, a log entry, everything pushed. Tell Claude "close the session" and it will do it with you.
