@@ -16,7 +16,7 @@ It should say Opus. If it does not, choose Opus from the list.
 
 ## 2. Turn on the status line
 
-The status line sits under the box you type in. Ours shows five things:
+The status line sits under the box you type in. Ours shows six things:
 
 | It shows | Why you want it |
 |---|---|
@@ -24,6 +24,7 @@ The status line sits under the box you type in. Ours shows five things:
 | The folder | So you know which project Claude is working in |
 | The git branch | So you know where your changes are going |
 | What this session has cost | So you see what building costs |
+| What the project has cost in all | Every session added up. This is the number that matters: what your lender has cost to build so far. |
 | How full the context is | When it is nearly full, Claude starts to forget. Start a new session before that. |
 
 The easy way: in Claude Code, in this folder, type:
@@ -47,12 +48,14 @@ By hand: copy `setup/statusline.mjs` to the `.claude` folder in your home folder
 
 The status line appears after your next message.
 
+The project's total is kept in a small ledger on your own computer: one file a project, in the `cost-ledger` folder inside the `.claude` folder in your home folder. It holds each session's cost and nothing else.
+
 ## 3. Check it
 
 Under the box you type in, you should see something like:
 
 ```
-Opus | humans-first-starter | main | session $0.00 | context 3% used
+Opus | humans-first-starter | main | session $0.00 | project $0.00 | context 3% used
 ```
 
 If you do, you are ready. Go to `sessions/session-1.md`.
