@@ -1,0 +1,64 @@
+# Set up Claude Code for the build
+
+Do this once, in session 1, after you have cloned your copy of this repository. It takes about five minutes.
+
+## 1. Use Opus
+
+Everyone builds with Claude Opus, so everyone's Claude behaves the same way.
+
+This repository already asks for it: `.claude/settings.json` sets the model to `opus`. To check, open Claude Code in this folder and type:
+
+```
+/model
+```
+
+It should say Opus. If it does not, choose Opus from the list.
+
+## 2. Turn on the status line
+
+The status line sits under the box you type in. Ours shows five things:
+
+| It shows | Why you want it |
+|---|---|
+| The model | So you know you are on Opus |
+| The folder | So you know which project Claude is working in |
+| The git branch | So you know where your changes are going |
+| What this session has cost | So you see what building costs |
+| How full the context is | When it is nearly full, Claude starts to forget. Start a new session before that. |
+
+The easy way: in Claude Code, in this folder, type:
+
+```
+/statusline use the script at setup/statusline.mjs in this repository, run with node
+```
+
+Claude copies the script and adds it to your own settings.
+
+By hand: copy `setup/statusline.mjs` to the `.claude` folder in your home folder, then add this to the `settings.json` file in that same folder:
+
+```json
+{
+  "statusLine": {
+    "type": "command",
+    "command": "node ~/.claude/statusline.mjs"
+  }
+}
+```
+
+The status line appears after your next message.
+
+## 3. Check it
+
+Under the box you type in, you should see something like:
+
+```
+Opus | humans-first-starter | main | session $0.00 | context 3% used
+```
+
+If you do, you are ready. Go to `sessions/session-1.md`.
+
+## If something is wrong
+
+- Nothing shows: type `node --version` in a terminal. The status line needs Node.
+- The model is not Opus: type `/model` and choose it.
+- Still stuck: ask Josh or Sandy.

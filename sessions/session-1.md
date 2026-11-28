@@ -2,6 +2,10 @@
 
 Mortgage stage: sales and marketing. A lender has to be found and trusted before it can lend.
 
+## Before you build
+
+Do `SETUP.md`: Opus as your model, and the status line.
+
 ## Round one: who your lender is
 
 1. Decide your lender's name, who it serves, and what it promises. Write it in a file called `brand.md`, in your own words.

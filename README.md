@@ -11,12 +11,16 @@ Everything here is for teaching. Humans First is not a real lender, Stella Brigh
 1. Press **Use this template** at the top of this page, then **Create a new repository**. That gives you your own copy.
 2. Clone your copy to your computer.
 3. Open the folder in Claude Code.
-4. Read `sessions/session-1.md`.
+4. Do `SETUP.md`: Opus as your model, and the status line.
+5. Read `sessions/session-1.md`.
 
 ## What is in here
 
 | Where | What |
 |---|---|
+| `SETUP.md` | How to set up Claude Code for the build: the model and the status line. |
+| `setup/statusline.mjs` | The status line's script. |
+| `.claude/settings.json` | Sets the model to Opus for this repository. |
 | `CLAUDE.md` | The rules Claude reads every time it works in your repository. You add to it. |
 | `knowledge/lifecycle.md` | The life of a loan, stage by stage, with the real terms. |
 | `knowledge/glossary.md` | The words, in plain English. |
