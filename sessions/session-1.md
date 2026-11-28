@@ -32,11 +32,13 @@ Humans First was for learning the loop. Now build your own.
 
 1. Press **Use this template** again and make a new repository for your lender.
 2. Write its `brand.md`: its name, who it serves, what it promises, its colors. `humans-first/brand.md` shows what a finished one looks like.
-3. Build its front door, and the start of Stella's application, the same way you did in class.
+3. Build its front door, then the application part: Stella can apply, from her file, and your lender has what it needs to answer her.
+4. Read Anthropic's essay "Building effective agents" (search for the title on anthropic.com). Come ready to say where your lender needs an agent, and where a plain step will do.
+5. Build on purpose: say what should exist before Claude builds it, correct what it builds, and write each correction down.
 
 ## Bring back to session 2
 
-- Your own lender, running: a name, a brand, a front door, and the start of Stella's application.
+- Your own lender, running: a name, a brand, a front door, and the application part.
 - Its `tasks/lessons.md`, with every correction you made.
 - Its `docs/methodology.md`, with an entry for every time you sat down to build.
 - One thing about how a mortgage works that you could not answer while you built.
