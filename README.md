@@ -1,0 +1,36 @@
+# Humans First starter
+
+The starting point for the Human Futures build: over six sessions you build a working mortgage lender and take one borrower, Stella Bright, through the whole life of her loan.
+
+Humans First is Tela's lender and the reference. It is a nonbank lender that makes one kind of loan: a non-QM bank statement loan for self-employed borrowers. You build your own lender, with your own name and brand, that makes the same kind of loan.
+
+Everything here is for teaching. Humans First is not a real lender, Stella Bright is not a real person, and the guidelines are not a real lender's guidelines.
+
+## First steps
+
+1. Press **Use this template** at the top of this page, then **Create a new repository**. That gives you your own copy.
+2. Clone your copy to your computer.
+3. Open the folder in Claude Code.
+4. Read `sessions/session-1.md`.
+
+## What is in here
+
+| Where | What |
+|---|---|
+| `CLAUDE.md` | The rules Claude reads every time it works in your repository. You add to it. |
+| `knowledge/lifecycle.md` | The life of a loan, stage by stage, with the real terms. |
+| `knowledge/glossary.md` | The words, in plain English. |
+| `knowledge/federal-rules.md` | The federal rules a home loan answers to, in plain words. |
+| `knowledge/humans-first-guidelines.md` | The reference lender's guidelines for its one loan. |
+| `borrower/stella-bright.md` | Stella's story. |
+| `borrower/stella-bright.json` | Stella's facts, for your lender to load. |
+| `sessions/` | What to do in each session, and what to bring back. |
+| `lessons.md` | Every correction you make, written down so it stays fixed. |
+
+The knowledge base is plain files on purpose. Claude reads them directly. You do not need to find, download, or index any guide.
+
+## The rules of the build
+
+- Made-up data only. No real person's information goes into anything you build.
+- You build the lender. Claude builds the software. You decide what is right.
+- When Claude gets something wrong, correct it, then write the correction in `lessons.md` or `CLAUDE.md` so it does not happen again.

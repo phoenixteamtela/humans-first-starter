@@ -1,0 +1,44 @@
+{
+  "note": "Stella Bright is a made-up person for teaching. Nothing here is a real person's information.",
+  "name": "Stella Bright",
+  "age": 34,
+  "household": "Single, no dependents",
+  "housingNow": { "kind": "rents", "monthlyRent": 1650, "missedPaymentsLast12Months": 0 },
+  "business": {
+    "name": "Bright Side Salon",
+    "kind": "Hair salon, sole owner",
+    "city": "Columbus",
+    "state": "OH",
+    "yearsOwned": 6
+  },
+  "creditScore": 712,
+  "property": {
+    "address": "1420 Larkspur Lane, Columbus, OH",
+    "kind": "Single-family house",
+    "use": "She will live in it",
+    "price": 420000,
+    "monthlyPropertyTax": 420,
+    "monthlyHomeInsurance": 130
+  },
+  "loanWanted": { "amount": 357000, "downPayment": 63000, "termYears": 30, "kind": "Fixed rate" },
+  "savings": { "checkingAndSavings": 94000, "retirement": 38000 },
+  "monthlyDebts": [
+    { "what": "Car loan", "payment": 410 },
+    { "what": "Student loan", "payment": 180 },
+    { "what": "Credit card, minimum", "payment": 95 }
+  ],
+  "businessDeposits": [
+    { "month": "2025-12", "deposits": 21500 },
+    { "month": "2026-01", "deposits": 11850 },
+    { "month": "2026-02", "deposits": 12650 },
+    { "month": "2026-03", "deposits": 14200 },
+    { "month": "2026-04", "deposits": 17900 },
+    { "month": "2026-05", "deposits": 19400 },
+    { "month": "2026-06", "deposits": 15300 },
+    { "month": "2026-07", "deposits": 13900 },
+    { "month": "2026-08", "deposits": 14550 },
+    { "month": "2026-09", "deposits": 15750 },
+    { "month": "2026-10", "deposits": 16800 },
+    { "month": "2026-11", "deposits": 18200 }
+  ]
+}
