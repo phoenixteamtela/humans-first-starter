@@ -16,7 +16,7 @@ It should say Opus. If it does not, choose Opus from the list.
 
 ## 2. Turn on the status line
 
-The status line sits under the box you type in. Ours shows six things:
+The status line sits under the box you type in, on two lines. The first line is where you are and what it has cost. The second is the context: what Claude is holding in mind.
 
 | It shows | Why you want it |
 |---|---|
@@ -25,7 +25,9 @@ The status line sits under the box you type in. Ours shows six things:
 | The git branch | So you know where your changes are going |
 | What this session has cost | So you see what building costs |
 | What the project has cost in all | Every session added up. This is the number that matters: what your lender has cost to build so far. |
-| How full the context is | When it is nearly full, Claude starts to forget. Start a new session before that. |
+| How much of the context is used | As a percent, and in thousands of tokens out of the whole window |
+| How much is left to 200K | The line to stay under. Past it a session costs more a message and is harder for Claude to keep straight. It turns red when less than 20K is left. Close the session and start a new one. |
+| How much is left in the whole window | When this runs out, Claude starts to forget the start of the conversation. |
 
 The easy way: in Claude Code, in this folder, type:
 
@@ -55,7 +57,8 @@ The project's total is kept in a small ledger on your own computer: one file a p
 Under the box you type in, you should see something like:
 
 ```
-Opus | humans-first-starter | main | session $0.00 | project $0.00 | context 3% used
+Opus | humans-first-starter | main | session $0.00 | project $0.00
+context 3% used (26K of 1,000K) | 174K left to 200K | 974K left in the window
 ```
 
 If you do, you are ready. Go to `sessions/session-1.md`.

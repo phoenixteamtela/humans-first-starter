@@ -1,5 +1,6 @@
-// A status line for Claude Code: the model, the folder, the git branch, what this session has cost, what the whole
-// project has cost across every session, and how full the context is. Claude Code sends the session's facts to this
+// A status line for Claude Code, on two lines. The first: the model, the folder, the git branch, what this session
+// has cost, and what the whole project has cost across every session. The second: how full the context is, how much
+// is left before 200K, and how much is left in the whole window. Claude Code sends the session's facts to this
 // script as JSON and shows what it prints. See SETUP.md for how to turn it on.
 //
 // The project's total is kept in a small ledger on your own computer, one file a project, in the cost-ledger folder
@@ -26,6 +27,8 @@ const project = facts.workspace?.project_dir ?? folder;
 const session = facts.session_id;
 const cost = facts.cost?.total_cost_usd;
 const used = facts.context_window?.used_percentage;
+const tokens = facts.context_window?.total_input_tokens;
+const size = facts.context_window?.context_window_size;
 
 // The ledger: this session's cost is written beside the others (it only ever goes up), and the project's total is
 // their sum. If the ledger cannot be read or written, the line still prints without the total.
@@ -59,10 +62,24 @@ try {
 }
 
 const color = (code, text) => `\u001b[${code}m${text}\u001b[0m`;
-const parts = [color(36, model), color(34, path.basename(folder))];
-if (branch) parts.push(color(32, branch));
-if (typeof cost === "number") parts.push(`session $${cost.toFixed(2)}`);
-if (typeof total === "number") parts.push(color(33, `project $${total.toFixed(2)}`));
-if (typeof used === "number") parts.push(color(used >= 80 ? 31 : 33, `context ${Math.round(used)}% used`));
 
-process.stdout.write(parts.join(" | "));
+// The first line: where you are and what it has cost.
+const first = [color(36, model), color(34, path.basename(folder))];
+if (branch) first.push(color(32, branch));
+if (typeof cost === "number") first.push(`session $${cost.toFixed(2)}`);
+if (typeof total === "number") first.push(color(33, `project $${total.toFixed(2)}`));
+
+// The second line: the context. How much is used, how much is left before 200K, and how much is left in the whole
+// window. 200K is the line to stay under: a session past it costs more a message and is harder for Claude to keep
+// straight. The count left before it turns red when less than 20K remains.
+const LINE = 200_000;
+const thousands = (tokens) => `${Math.round(tokens / 1000).toLocaleString("en-US")}K`;
+const second = [];
+if (typeof used === "number") second.push(`context ${Math.round(used)}% used${typeof tokens === "number" && typeof size === "number" ? ` (${thousands(tokens)} of ${thousands(size)})` : ""}`);
+if (typeof tokens === "number") {
+  const toLine = Math.max(0, LINE - tokens);
+  second.push(color(toLine < 20_000 ? 31 : 32, `${thousands(toLine)} left to 200K`));
+  if (typeof size === "number") second.push(`${thousands(Math.max(0, size - tokens))} left in the window`);
+}
+
+process.stdout.write(second.length ? `${first.join(" | ")}\n${second.join(" | ")}` : first.join(" | "));
